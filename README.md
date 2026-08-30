@@ -9,7 +9,7 @@
 ### 🖼️ 个人横幅
 <!-- 这里的图片可以换成你自己喜欢的动图 (GIF) 链接，例如存放于图床的链接 -->
 <p align="center">
-  <img src=""C:\Users\Ahuan\Desktop\校徽院徽\chengxuyuan.jpg"" alt="Banner" width="100%" />
+  <img src="https://github.com/HaooaHStudy/HaooaHStudy/commit/58d17eefb684a18153ae7d7110410f477b3fd68a#commitcomment-192874566" alt="Banner" width="100%" />
 </p>
 
 ### 🛠️ 技术栈与工具
