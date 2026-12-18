@@ -15,6 +15,6 @@
 ### 🛠️ 技术栈与工具
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,anaconda,opencv,mysql,redis,html,css,javascript,react,tensorflow,vue,docker,git,github,linux,nginx,windows,vscode,idea,pycharm,rabbitmq" />
+    <img src="https://skillicons.dev/icons?i=java,spring,python,anaconda,opencv,mysql,redis,html,css,javascript,react,tensorflow,vue,docker,git,github,linux,nginx,windows,vscode,idea,pycharm,rabbitmq,dart,flutter,gmail,matlab,npm,ubuntu,vite" />
   </a>
 </p>
